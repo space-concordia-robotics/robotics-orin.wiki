@@ -1,0 +1,1 @@
+![](https://github.com/space-concordia-robotics/robotics-orin/blob/main/Graphs/ZED2Camera.png)
